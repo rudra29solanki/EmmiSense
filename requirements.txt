@@ -1,0 +1,13 @@
+# Core model and notebook runtime dependencies. KaggleHub is used only when
+# EMMISENSE_DOWNLOAD_DATA=1 is explicitly set in the notebook environment.
+numpy
+pandas
+scikit-learn
+xgboost
+shap
+matplotlib
+seaborn
+joblib
+jupyter
+kagglehub
+streamlit

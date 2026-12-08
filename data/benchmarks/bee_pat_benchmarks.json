@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "registry_status": "verified_partial_historical_extract",
+  "as_of_date": "2026-11-19",
+  "notes": [
+    "PAT SEC records are separate from CCTS GEI records and must never be combined into a common compliance score.",
+    "The only included row is a historical, anonymized BEE Cement PAT Cycle I normalization table entry. It is not identifiable as a real designated consumer and is not eligible for mapping to a live facility.",
+    "No sector average, best-in-class value, or actual SEC is inferred from this sample."
+  ],
+  "records": [
+    {
+      "record_id": "PAT-CEMENT-I-PPC-ANON-PLANT1",
+      "sector": "Cement",
+      "subsector": "Portland Pozzolana Cement (PPC)",
+      "designated_consumer": "PPC Plant 1 (anonymized BEE table row; identity unavailable)",
+      "pat_cycle": "I",
+      "baseline_year": "2009-10",
+      "target_year": "2014-15",
+      "baseline_sec": 712.31,
+      "target_sec": 683.89,
+      "actual_sec": null,
+      "sec_unit": "kcal/kg",
+      "energy_type": "Net gate-to-gate energy, normalized to kcal",
+      "source_publication": "BEE Normalization Document and M&V Guidelines for Cement Sector, PAT Cycle I, section 5.4.1, Major Product PPC, table row Plant 1",
+      "source_url": "https://www.beeindia.gov.in/sites/default/files/Cement-1-44.pdf",
+      "verification_status": "officially_published_historical_anonymized",
+      "mapping_eligible": false,
+      "data_limitations": "BEE publishes the row as Plant 1 without a real DC name. Baseline and target SEC are historical normalized values; no actual assessment-year SEC is reported in this row. Do not treat this as an entity-specific target for a real facility."
+    }
+  ]
+}

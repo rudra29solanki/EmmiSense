@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "note": "No factor in this file is represented as verified. Populate only after recording and reviewing the cited official source and its applicability.",
+  "factors": [
+    {
+      "factor_name": "Notebook demonstration grid factor",
+      "value": 0.7,
+      "unit": "kg CO2e/kWh",
+      "applicable_energy_type": "purchased_electricity",
+      "fuel_or_energy_type": "grid electricity",
+      "source": "Original notebook demonstration constant (not independently sourced)",
+      "source_url": null,
+      "reporting_year": null,
+      "verification_status": "illustrative_unverified",
+      "available_for_compliance": false
+    },
+    {
+      "factor_name": "Diesel combustion",
+      "value": null,
+      "unit": "kg CO2e/L",
+      "applicable_energy_type": "fuel_combustion",
+      "fuel_or_energy_type": "diesel",
+      "source": null,
+      "source_url": null,
+      "reporting_year": null,
+      "verification_status": "unavailable",
+      "available_for_compliance": false
+    },
+    {
+      "factor_name": "Petrol combustion",
+      "value": null,
+      "unit": "kg CO2e/L",
+      "applicable_energy_type": "fuel_combustion",
+      "fuel_or_energy_type": "petrol",
+      "source": null,
+      "source_url": null,
+      "reporting_year": null,
+      "verification_status": "unavailable",
+      "available_for_compliance": false
+    },
+    {
+      "factor_name": "Natural gas combustion",
+      "value": null,
+      "unit": "kg CO2e/m3",
+      "applicable_energy_type": "fuel_combustion",
+      "fuel_or_energy_type": "natural_gas",
+      "source": null,
+      "source_url": null,
+      "reporting_year": null,
+      "verification_status": "unavailable",
+      "available_for_compliance": false
+    }
+  ]
+}

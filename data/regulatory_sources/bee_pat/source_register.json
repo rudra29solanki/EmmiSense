@@ -1,0 +1,34 @@
+{
+  "register_version": 1,
+  "verification_date": "2026-11-19",
+  "documents": [
+    {
+      "document_title": "Notification for PAT Cycle I (2012)",
+      "notification_number": null,
+      "notification_date": null,
+      "publication_date": "2012",
+      "issuing_authority": "Ministry of Power, Government of India; hosted by BEE",
+      "official_url": "https://beeindia.gov.in/WriteReadData/RTF1984/Notification-%20PAT%20Cycle%20I%20%282012%29_0.pdf",
+      "local_archived_filename": "BEE_PAT_Cycle_I_Notification.pdf",
+      "sha256": "CC403E2D68341BD362F6A974383156AC4DF28EACE7772960403B1815ECB18A6E",
+      "verification_status": "archived_official_bee_notification",
+      "applicable_sectors": ["Aluminium", "Cement", "Chlor-Alkali", "Fertilizer", "Iron and Steel", "Pulp and Paper", "Textile", "Thermal Power Plant"],
+      "relevant_pages_or_annexures": "The notification and schedules are retained in full; cycle dates are cross-checked against the BEE PAT overview.",
+      "notes": "BEE identifies PAT Cycle I as FY 2012-13 to FY 2014-15 and lists its cycle notification on the official PAT notification page."
+    },
+    {
+      "document_title": "BEE Normalization Document and M&V Guidelines for Cement Sector (PAT Cycle I), part 2",
+      "notification_number": null,
+      "notification_date": null,
+      "publication_date": null,
+      "issuing_authority": "Bureau of Energy Efficiency, Ministry of Power, Government of India",
+      "official_url": "https://www.beeindia.gov.in/sites/default/files/Cement-45-85.pdf",
+      "local_archived_filename": "BEE_Cement_PAT_I_Normalization_Part2.pdf",
+      "sha256": "2DE4AB6FF3FF0FA22CC6EB785C966C698532DA6A0B5FC26DB2E90E6E09BED88A",
+      "verification_status": "archived_official_bee_methodology",
+      "applicable_sectors": ["Cement"],
+      "relevant_pages_or_annexures": "Cycle I cement normalisation and M&V guidance; retained complete in 15 pages.",
+      "notes": "The corresponding official Part 1 URL is referenced by BEE's indexed PDF content and PAT registry, but currently returns an HTTP 404 from direct retrieval and is not locally archived. The anonymized Plant 1 row is therefore retained as non-mappable historical context only."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "register_version": 1,
+  "verification_date": "2026-11-19",
+  "documents": [
+    {
+      "document_title": "Greenhouse Gases Emission Intensity Target Rules, 2025",
+      "gazette_number": "G.S.R. 739(E)",
+      "notification_date": "2025-10-08",
+      "publication_date": "2025-10-08",
+      "issuing_authority": "Ministry of Environment, Forest and Climate Change, Government of India",
+      "official_url": "https://beeindia.gov.in/showfile.php?lang=1&level=2&lid=501&ls_id=717",
+      "gazette_url": "https://egazette.gov.in/WriteReadData/2025/266804.pdf",
+      "local_archived_filename": "GSR_739_E_2025-10-08.pdf",
+      "sha256": "363A9012455D7CD511CC75F0F9464E154311A777C3D3559309D138288D4656D8",
+      "verification_status": "verified_final_official_bee_copy",
+      "applicable_sectors": ["Aluminium", "Cement", "Chlor-Alkali", "Pulp and Paper"],
+      "relevant_pages_or_annexures": "Printed Gazette pages 1-3 rules; entity schedules through PDF pages 31-47; Aluminium starts on page 31, Cement Table 2 on page 32 (PPC rows pages 32-33), Chlor-Alkali on page 46, and Pulp and Paper on page 47.",
+      "notes": "PDF identity, G.S.R. number, date, Gazette registration ID CG-DL-E-09102025-266804, final rule text and Cement schedule rows checked against the archived PDF."
+    },
+    {
+      "document_title": "Greenhouse Gases Emission Intensity Target (Amendment) Rules, 2025",
+      "gazette_number": "G.S.R. 25(E)",
+      "notification_date": "2026-01-13",
+      "publication_date": "2026-01-16",
+      "issuing_authority": "Ministry of Environment, Forest and Climate Change, Government of India",
+      "official_url": "https://beeindia.gov.in/WriteReadData/RTF1984/RTF-PDF-de57eb4cfcc5ab0c_1776057184.pdf",
+      "gazette_url": "https://egazette.gov.in/WriteReadData/2026/269375.pdf",
+      "local_archived_filename": "GSR_25_E_2026-01-13.pdf",
+      "sha256": "877C71816EE1E846B426F6D8C7D1583BCFDAA161335EDA5907BC1D2EA815A485",
+      "verification_status": "verified_final_official_bee_copy",
+      "applicable_sectors": ["Secondary Aluminium", "Petroleum Refinery", "Petrochemicals", "Textile"],
+      "relevant_pages_or_annexures": "Second Schedule inserted after First Schedule; Petroleum Refinery schedule at PDF pages 48-51; Textile schedule at PDF pages 52-63.",
+      "notes": "Archived BEE-hosted Gazette copy checked. Its Gazette registration ID is CG-DL-E-16012026-269375; the rules state commencement on Gazette publication. Petroleum Refinery and Textile rows are superseded by G.S.R. 794(E) from that later amendment's effective date."
+    },
+    {
+      "document_title": "Greenhouse Gases Emission Intensity Target (Amendment) Rules, 2026",
+      "gazette_number": "G.S.R. 794(E)",
+      "notification_date": "2026-09-07",
+      "publication_date": "2026-09-21",
+      "gazette_issue_date": "2026-09-09",
+      "issuing_authority": "Ministry of Environment, Forest and Climate Change, Government of India",
+      "official_url": "https://egazette.gov.in/WriteReadData/2026/276352.pdf",
+      "local_archived_filename": "GSR_794_E_2026-09-07.pdf",
+      "sha256": "D010098B26499CE193745A9CE82E9AD3D470595320D169CF750B7A52C061104F",
+      "verification_status": "verified_final_primary_egazette_pdf",
+      "applicable_sectors": ["Petroleum Refinery", "Textile"],
+      "relevant_pages_or_annexures": "The amendment substitutes the Second Schedule Petroleum Refinery entries at PDF pages 26-28 and Textile entries beginning at PDF page 29; full substituted schedules are in the archived 42-page Gazette PDF.",
+      "notes": "The official eGazette PDF was retrieved locally and inspected. The PDF identifies G.S.R. 794(E), notification date 7 September 2026, Gazette issue 9 September, and substitution of Petroleum Refinery and Textile schedules. Gazette ID CG-DL-E-21092026-276352 records publication on 21 September 2026. Rule commencement is on Gazette publication; affected targets use this schedule from 2026-09-21. Prior 2025-26 targets in G.S.R. 25(E) are retained historically and must not be treated as the current schedule after the amendment's effective date."
+    },
+    {
+      "document_title": "Detailed Procedure for Compliance Mechanism under CCTS",
+      "gazette_number": null,
+      "notification_date": null,
+      "publication_date": "2026-05-22",
+      "issuing_authority": "Bureau of Energy Efficiency, Ministry of Power, Government of India",
+      "official_url": "https://beeindia.gov.in/showfile.php?lang=1&level=2&lid=660&ls_id=763",
+      "local_archived_filename": "BEE_Detailed_Procedure_Compliance_2026-05-22.pdf",
+      "sha256": "703414782B7BC312F64374D85B23BB2B298E4D569FE9352BB3F7AA4E6F8574E9",
+      "verification_status": "verified_official_bee_procedure",
+      "applicable_sectors": ["Aluminium", "Cement", "Chlor-Alkali", "Iron and Steel", "Fertilizer", "Pulp and Paper", "Textile", "Petrochemicals", "Petroleum Refinery"],
+      "relevant_pages_or_annexures": "Sections 2-5 cover compliance mechanism, target/entity principles, boundaries, gases, monitoring and reporting; Annexures I-II cover GWP and equivalent products; all 45 PDF pages retained.",
+      "notes": "BEE's current listed procedure linked from the official BEE CCTS/press release page (listing updated 22 May 2026). Iron and Steel inclusion as a procedure sector does not make draft G.S.R. 517(E) a final notified target schedule."
+    },
+    {
+      "document_title": "Greenhouse Gases Emission Intensity Target (Amendment) Rules, 2025 for Iron and Steel Sector (draft notification)",
+      "gazette_number": "G.S.R. 517(E) (Draft)",
+      "notification_date": "2026-06-26",
+      "publication_date": "2026-07-02",
+      "issuing_authority": "Ministry of Environment, Forest and Climate Change, Government of India",
+      "official_url": "https://www.beeindia.gov.in/WriteReadData/RTF1984/RTF-PDF-bbce4f833a613eae_1783081829.pdf",
+      "gazette_url": "https://egazette.gov.in/WriteReadData/2026/274012.pdf",
+      "local_archived_filename": "GSR_517_E_DRAFT_Iron_Steel_2026-06-26.pdf",
+      "sha256": "CD43F6BF560609992C6985FA8E299DD82DA56595485712C47A5201ED3BE3A946",
+      "verification_status": "verified_draft_noncomputable",
+      "applicable_sectors": ["Iron and Steel (proposed only)"],
+      "relevant_pages_or_annexures": "Draft proposed schedule at PDF pages 31-56.",
+      "notes": "The archived BEE-hosted document opens as a draft and invites objections/suggestions. Proposed entities and values are excluded from ccts_targets.json. A final Iron and Steel target notification was not verified in the official source set checked on 2026-11-19."
+    }
+  ]
+}
