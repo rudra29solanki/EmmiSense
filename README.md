@@ -30,6 +30,10 @@ It brings together predictive analytics and India's evolving carbon market frame
 
 EmmiSense is designed as a public-data-driven prototype that demonstrates how Machine Learning and regulatory analytics can support more informed industrial sustainability decisions.
 
+## 🏗️ System Architecture
+
+![EmmiSense System Architecture](docs/images/emmisense_architecture.png)
+
 ## 🎯 Key Features
 
 - **Solar Power Forecasting:** Predicts solar power generation using a trained XGBoost regression model.
